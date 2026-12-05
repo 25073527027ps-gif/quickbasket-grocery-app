@@ -1,3 +1,0 @@
-QuickBasket
-Deployment trigger
-QuickBasket deployment trigger 2
